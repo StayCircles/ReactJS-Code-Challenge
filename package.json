@@ -2,6 +2,9 @@
   "name": "reactjs-code-challenge",
   "version": "0.1.0",
   "private": true,
+  "resolutions": {
+    "**/websocket-driver": "0.8.3"
+  },
   "dependencies": {
     "react": "^16.8.6",
     "react-dom": "^16.8.6",
